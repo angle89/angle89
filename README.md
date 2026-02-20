@@ -1,10 +1,17 @@
 ## Hi there 👋 I am CHEN Zehao
 
-<!--
-**angle89/angle89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently in SEU  majoring in Architecture
-- 🌱 I’m currently learning AI 
+- 🌱 I’m currently learning AI
+- 💖**Architecture · Writing · Photography · Tech**
+##   My Life Brief
+
+  **Engaging the world with sincerity, constructing it with dreams.**
+  >  *A wanderer in reality, an architect of the future.*
+
+## My Vision for Future Research:
+- Spatial Intelligence & Generative Reconstruction
+- Computational Perception & Immersive Display
+- Knowledge-driven Multi-agent Systems
+
+## My Research Pathway Now in 2026:
 
